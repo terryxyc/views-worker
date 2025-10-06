@@ -1,0 +1,13 @@
+name = "views-worker"
+main = "src/worker.js"
+compatibility_date = "2025-10-07"
+
+[vars]
+TZ = "Asia/Taipei"
+THROTTLE_MS = "30000"
+FIREBASE_PROJECT_ID = "heidoh-view-counter"
+FIREBASE_DATABASE_ID = "(default)"
+GOOGLE_SA_EMAIL = "view-counter@heidoh-view-counter.iam.gserviceaccount.com"
+
+# Put the private key in a secret (next step):
+# GOOGLE_SA_PRIVATE_KEY
